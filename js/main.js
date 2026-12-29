@@ -131,9 +131,9 @@ function renderProjects() {
   setText(countEl, `Showing ${list.length} of ${projects.length} selected projects`);
   container.textContent = '';
 
-  list.forEach((project) => {
+  list.forEach((project, idx) => {
     const card = document.createElement('article');
-    card.className = 'project-card';
+    card.className = `project-card${activeCategory === 'All' && idx === 0 ? ' is-featured' : ''}`;
 
     const mediaBtn = document.createElement('button');
     mediaBtn.type = 'button';
@@ -144,7 +144,7 @@ function renderProjects() {
     const img = document.createElement('img');
     img.src = project.image;
     img.alt = project.alt;
-    img.loading = 'lazy';
+    img.decoding = 'async';
     img.width = 640;
     img.height = 360;
 
