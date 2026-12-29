@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://isaacihoon-python.github.io/Tech_Portfolio/sitemap.xml
