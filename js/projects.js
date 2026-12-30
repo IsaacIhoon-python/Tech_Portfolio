@@ -8,7 +8,7 @@ export const profile = {
   phone: '+234 806 943 6267',
   whatsapp: 'https://wa.me/2348069436267',
   calendly: 'https://calendly.com/isaacihoon/executive-va-discovery',
-  vaPortfolio: 'https://executive-va-lemon.vercel.app',
+  vaPortfolio: 'https://isaac-executive-portfolio.vercel.app',
   github: 'https://github.com/IsaacIhoon-python',
   linkedin: 'https://www.linkedin.com/in/ihoon-a-isaac',
   danovate: 'https://danovatesolutions.org/isaac-aondohemba-ihoon/',
@@ -45,9 +45,9 @@ export const projects = [
       'A responsive React + Vite single-page application allowing employees to submit Capital, Personnel, and Overhead vouchers while enabling reviewers to filter, inspect, and approve or reject requests.',
     image: 'assets/images/pica-portal.webp',
     alt: 'Modern corporate laptop displaying the PICA Employee Portal web application workspace',
-    stack: ['React 18', 'Vite 5', 'React Router', 'Tailwind CSS', 'Context API'],
+    stack: ['React 18', 'Vite 8', 'React Router 7', 'Tailwind CSS', 'Context API'],
     repo: 'https://github.com/IsaacIhoon-python/pica-employee-portal',
-    live: null,
+    live: 'https://pica-employee-portal.vercel.app',
     problem:
       'Manual spreadsheet-based voucher tracking slows down internal approvals and makes it difficult to monitor pending vs. approved spend across departments.',
     solution:

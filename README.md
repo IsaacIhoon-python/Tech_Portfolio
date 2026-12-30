@@ -2,7 +2,7 @@
 
 A fast, zero-dependency **HTML5, CSS3, and Vanilla ES Modules** developer portfolio showcasing Ihoon Isaac's web applications, frontend engineering, C#/.NET OOP projects, and Python CLI utilities.
 
-> **Companion Portfolio:** Looking for executive support, CRM systems, and AI operations work? Visit the [Executive VA Portfolio](https://executive-va-lemon.vercel.app) (`Executive_VA` repo).
+> **Companion Portfolio:** Looking for executive support, CRM systems, and AI operations work? Visit the [Executive VA Portfolio](https://isaac-executive-portfolio.vercel.app) (`Executive_VA` repo).
 
 ## Stack Decision
 
