@@ -22,12 +22,13 @@ Built with **semantic HTML5, custom CSS, and ES Modules** intentionally:
 ## Featured Projects
 
 1. **PICA Employee Portal** — React + Vite voucher & approvals app
-2. **Abuja Chamber of Commerce** — Responsive directory & discovery site (`wdd231`)
-3. **Abuja Restaurant Guide** — ES-module food discovery app (`wdd231/final-project`)
-4. **C# OOP Engineering Suite** — 17 .NET 10 applications (`cse210-projects`)
-5. **Python Utilities & CLI Suite** — 7 refactored Python 3 tools
-6. **Dynamic Web & Temples Gallery** — DOM filtering & forms (`wdd131`)
-7. **White Water Rafting Site** — Multi-page static site (`wdd130`)
+2. **GraceBridge Giving** — Next.js 16 + Stripe multi-currency (`USD`/`NGN`) donation portal (`Donation-Site`)
+3. **Abuja Chamber of Commerce** — Responsive directory & discovery site (`wdd231`)
+4. **Abuja Restaurant Guide** — ES-module food discovery app (`wdd231/final-project`)
+5. **C# OOP Engineering Suite** — 17 .NET 10 applications (`cse210-projects`)
+6. **Python Utilities & CLI Suite** — 7 refactored Python 3 tools
+7. **Dynamic Web & Temples Gallery** — DOM filtering & forms (`wdd131`)
+8. **White Water Rafting Site** — Multi-page static site (`wdd130`)
 
 ## Run Locally
 

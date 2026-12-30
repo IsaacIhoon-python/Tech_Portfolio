@@ -131,9 +131,9 @@ function renderProjects() {
   setText(countEl, `Showing ${list.length} of ${projects.length} selected projects`);
   container.textContent = '';
 
-  list.forEach((project, idx) => {
+  list.forEach((project) => {
     const card = document.createElement('article');
-    card.className = `project-card${activeCategory === 'All' && idx === 0 ? ' is-featured' : ''}`;
+    card.className = 'project-card';
 
     const mediaBtn = document.createElement('button');
     mediaBtn.type = 'button';
@@ -460,6 +460,7 @@ function initTerminal() {
     stack: stackGroups.map((g) => `${g.label.padEnd(18)} ${g.items.join(', ')}`),
     repos: [
       'pica-employee-portal     React + Vite expense voucher & approval app',
+      'Donation-Site            Next.js 16 + Stripe USD/NGN giving portal',
       'wdd231                   Abuja Chamber of Commerce + Restaurant Guide',
       'cse210-projects          17 C# / .NET 10 OOP applications',
       'wdd131                   Dynamic JS gallery, forms & web portfolio',
