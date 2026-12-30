@@ -65,37 +65,8 @@ export const projects = [
     ],
   },
   {
-    id: 'gracebridge-giving',
-    index: '02',
-    title: 'GraceBridge Giving',
-    category: 'Web Apps',
-    year: '2026',
-    tagline: 'Church & community stewardship donation portal built with Next.js 16 and Stripe Checkout.',
-    summary:
-      'A calm, transparent online giving demo featuring fund designation across 5 ministries, one-time vs. monthly recurring gifts, exact Stripe processing-fee gross-up calculation, server-validated checkout, and verified receipt summaries.',
-    image: 'assets/images/gracebridge-giving.webp',
-    alt: 'Sunlit modern church sanctuary interior for GraceBridge Giving',
-    stack: ['Next.js 16', 'React 19', 'TypeScript', 'Stripe API'],
-    repo: 'https://github.com/IsaacIhoon-python/Donation-Site',
-    live: 'https://v0-donation-site-dun.vercel.app',
-    problem:
-      'Non-profit and church giving portals often feel cluttered or opaque, leaving donors unsure how fees and fund designations are tracked.',
-    solution:
-      'Engineered an editorial alabaster-and-forest giving experience backed by server-validated Next.js API routes (/api/checkout and /api/session) using Stripe Checkout in test mode with graceful local preview fallback.',
-    highlights: [
-      'Server-side amount ($1–$50,000), fund ID, and email validation before creating any Stripe session.',
-      'Optional gross-up fee coverage toggle (2.9% + $0.30) ensuring 100% net gift reaches the chosen fund.',
-      'Verified /thank-you receipt lookup retrieving non-sensitive session metadata directly from Stripe.',
-    ],
-    metrics: [
-      { label: 'Funds Supported', value: '5 funds' },
-      { label: 'Vulnerabilities', value: '0' },
-      { label: 'Hosting', value: 'Vercel' },
-    ],
-  },
-  {
     id: 'abuja-chamber',
-    index: '03',
+    index: '02',
     title: 'Abuja Chamber of Commerce',
     category: 'Frontend',
     year: '2026',
@@ -132,7 +103,7 @@ export const projects = [
   },
   {
     id: 'abuja-dining-guide',
-    index: '04',
+    index: '03',
     title: 'Abuja Restaurant Guide',
     category: 'Web Apps',
     year: '2026',
@@ -167,7 +138,7 @@ export const projects = [
   },
   {
     id: 'cse210-oop-suite',
-    index: '05',
+    index: '04',
     title: 'C# OOP Engineering Suite',
     category: 'C# / OOP',
     year: '2026',
@@ -206,7 +177,7 @@ export const projects = [
   },
   {
     id: 'python-cli-suite',
-    index: '06',
+    index: '05',
     title: 'Python Utilities & CLI Suite',
     category: 'Python',
     year: '2025',
@@ -244,7 +215,7 @@ export const projects = [
   },
   {
     id: 'wdd131-dynamic-web',
-    index: '07',
+    index: '06',
     title: 'Dynamic Web & Temples Gallery',
     category: 'Frontend',
     year: '2026',
@@ -281,7 +252,7 @@ export const projects = [
   },
   {
     id: 'wwr-rafting',
-    index: '08',
+    index: '07',
     title: 'White Water Rafting Site',
     category: 'Frontend',
     year: '2025',
