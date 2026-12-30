@@ -176,7 +176,7 @@ export const projects = [
     ],
     subRepos: [
       { label: 'Wind-Chill Calculator', url: 'https://github.com/IsaacIhoon-python/Wind-Chill-Calculator' },
-      { label: 'Shopping Cart', url: 'https://github.com/IsaacIhoon-python/Shorping-Cart' },
+      { label: 'Shopping Cart', url: 'https://github.com/IsaacIhoon-python/Shopping-Cart' },
       { label: 'Grade Calculator', url: 'https://github.com/IsaacIhoon-python/Grade-Calculator' },
       { label: 'Meal Cost Calculator', url: 'https://github.com/IsaacIhoon-python/Meal_Cost_Calculator' },
       { label: 'Adventure Game', url: 'https://github.com/IsaacIhoon-python/Adventure-Game' },
