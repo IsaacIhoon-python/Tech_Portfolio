@@ -293,7 +293,7 @@ function openProjectModal(id) {
   if (project.subRepos && project.subRepos.length > 0) {
     const subTitle = document.createElement('h3');
     subTitle.className = 'modal-subtitle';
-    subTitle.textContent = 'Included Repositories';
+    subTitle.textContent = 'Included Projects & Folders';
     const subWrap = document.createElement('div');
     subWrap.className = 'subrepo-links';
     project.subRepos.forEach((sr) => {

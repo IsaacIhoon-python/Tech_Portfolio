@@ -85,11 +85,19 @@ export const projects = [
     highlights: [
       'Fixed an undefined weather description crash and removed hardcoded OpenWeatherMap credentials.',
       'Eliminated a DOM XSS risk on thankyou.html by rendering query params with safe textContent nodes.',
-      'Added HTTP error handling, rel="noopener noreferrer", and accessible controls.',
+      'Added HTTP error handling, aria-expanded nav toggles, rel="noopener noreferrer", and safe DOM rendering in course.js.',
+    ],
+    subRepos: [
+      { label: 'Chamber Home (Live)', url: 'https://isaacihoon-python.github.io/wdd231/chamber/index.html' },
+      { label: 'Member Directory (Live)', url: 'https://isaacihoon-python.github.io/wdd231/chamber/directory.html' },
+      { label: 'Discover Abuja (Live)', url: 'https://isaacihoon-python.github.io/wdd231/chamber/discover.html' },
+      { label: 'Join Chamber Form (Live)', url: 'https://isaacihoon-python.github.io/wdd231/chamber/join.html' },
+      { label: 'Latter-day Prophets (Live)', url: 'https://isaacihoon-python.github.io/wdd231/prophets.html' },
+      { label: 'WDD 231 Home (Live)', url: 'https://isaacihoon-python.github.io/wdd231/' },
     ],
     metrics: [
       { label: 'Dependencies', value: '0' },
-      { label: 'Pages', value: '4 core' },
+      { label: 'Pages', value: '6 live' },
       { label: 'Hosting', value: 'GitHub Pages' },
     ],
   },
@@ -105,7 +113,7 @@ export const projects = [
     image: 'assets/images/abuja-dining.webp',
     alt: 'Abuja Restaurant Guide dining photography',
     stack: ['HTML5', 'CSS3', 'ES Modules', 'Native Dialog API', 'localStorage'],
-    repo: 'https://github.com/IsaacIhoon-python/wdd231',
+    repo: 'https://github.com/IsaacIhoon-python/wdd231/tree/main/final-project',
     live: 'https://isaacihoon-python.github.io/wdd231/final-project/index.html',
     problem:
       'Diners searching across Abuja often bounce between fragmented social pages with no unified price, location, or category filtering.',
@@ -114,7 +122,13 @@ export const projects = [
     highlights: [
       'Fixed repeated modal backdrop listener attachment and added null guards across all DOM queries.',
       'Eliminated DOM XSS on form-action.html by replacing innerHTML interpolation with DOM APIs.',
-      'Restored missing favicon asset and verified zero broken local references across the repository.',
+      'Added rel="noopener noreferrer" across all external links and verified zero broken local references.',
+    ],
+    subRepos: [
+      { label: 'Home & Spotlights (Live)', url: 'https://isaacihoon-python.github.io/wdd231/final-project/index.html' },
+      { label: 'Browse Restaurants (Live)', url: 'https://isaacihoon-python.github.io/wdd231/final-project/browse.html' },
+      { label: 'About & Suggest Form (Live)', url: 'https://isaacihoon-python.github.io/wdd231/final-project/about.html' },
+      { label: 'Walkthrough Video (Loom)', url: 'https://www.loom.com/share/3f62096374bd4db18b574e003036cb48' },
     ],
     metrics: [
       { label: 'Architecture', value: '6 ES Modules' },
@@ -141,9 +155,19 @@ export const projects = [
     solution:
       'Built modular class hierarchies with abstract base classes, polymorphic method overrides, encapsulated fields, and robust console workflows across 7 progressive weekly modules.',
     highlights: [
-      'Fixed Fraction.GetTop() returning _bottom, added GetBottom(), and blocked zero denominators.',
-      'Fixed ChecklistGoal awarding completion bonus repeatedly after passing its target count.',
-      'Added int.TryParse validation, ISO-8601 Journal serialization, and PascalCase file naming.',
+      'Fixed Fraction.GetTop() returning _bottom, ChecklistGoal duplicate bonus, and Exercise2 grading 100 as A-.',
+      'Fixed Exercise4 empty-list crash, ScriptureMemorizer re-hiding hidden words, and Journal false load success.',
+      'Replaced unsafe int.Parse calls across week01, Mindfulness, and EternalQuest with TryParse validation.',
+    ],
+    subRepos: [
+      { label: 'EternalQuest (Week 06)', url: 'https://github.com/IsaacIhoon-python/cse210-projects/tree/main/week06/EternalQuest' },
+      { label: 'ExerciseTracking (Week 07)', url: 'https://github.com/IsaacIhoon-python/cse210-projects/tree/main/week07/ExerciseTracking' },
+      { label: 'Mindfulness (Week 05)', url: 'https://github.com/IsaacIhoon-python/cse210-projects/tree/main/week05/Mindfulness' },
+      { label: 'OnlineOrdering (Week 04)', url: 'https://github.com/IsaacIhoon-python/cse210-projects/tree/main/week04/OnlineOrdering' },
+      { label: 'YouTubeVideos (Week 04)', url: 'https://github.com/IsaacIhoon-python/cse210-projects/tree/main/week04/YouTubeVideos' },
+      { label: 'ScriptureMemorizer (Week 03)', url: 'https://github.com/IsaacIhoon-python/cse210-projects/tree/main/week03/ScriptureMemorizer' },
+      { label: 'Fractions (Week 03)', url: 'https://github.com/IsaacIhoon-python/cse210-projects/tree/main/week03/Fractions' },
+      { label: 'Journal App (Week 02)', url: 'https://github.com/IsaacIhoon-python/cse210-projects/tree/main/week02/Journal' },
     ],
     metrics: [
       { label: 'Projects Built', value: '17 / 17' },
@@ -208,14 +232,22 @@ export const projects = [
     solution:
       'Built clean DOM-rendered components with responsive media queries, safe element creation, persistent filter state, and accessible aria attributes.',
     highlights: [
-      'Refactored project cards to safe DOM creation (removing raw innerHTML string concat).',
-      'Added aria-expanded mobile menu state, rel="noopener noreferrer", and null guards.',
-      'Corrected project categorization and added full repository documentation.',
+      'Refactored project cards to safe DOM creation and removed dead via.placeholder.com fallback.',
+      'Rebuilt week02/bom-activity/bom.html into valid HTML5 with viewport metadata, label, and stylesheet.',
+      'Added aria-expanded menu state, formatted numbers, rel="noopener noreferrer", and null guards across JS.',
+    ],
+    subRepos: [
+      { label: 'Personal Portfolio Site (Live)', url: 'https://isaacihoon-python.github.io/wdd131/project/index.html' },
+      { label: 'Filtered Temples (Live)', url: 'https://isaacihoon-python.github.io/wdd131/filtered-temples.html' },
+      { label: 'Nigeria Place Page (Live)', url: 'https://isaacihoon-python.github.io/wdd131/place.html' },
+      { label: 'Product Review Form (Live)', url: 'https://isaacihoon-python.github.io/wdd131/form.html' },
+      { label: 'BoM Chapters List (Live)', url: 'https://isaacihoon-python.github.io/wdd131/week02/bom-activity/bom.html' },
+      { label: 'Temple Album (Live)', url: 'https://isaacihoon-python.github.io/wdd131/week02/temple-assignment/temples.html' },
     ],
     metrics: [
       { label: 'Broken Refs', value: '0' },
       { label: 'JS Errors', value: '0' },
-      { label: 'Hosting', value: 'GitHub Pages' },
+      { label: 'Live Pages', value: '6 pages' },
     ],
   },
   {
@@ -238,8 +270,15 @@ export const projects = [
       'Structured reusable layout stylesheets, semantic page regions, responsive trip grids, and verified asset paths across every HTML page.',
     highlights: [
       'Fixed 5 broken relative image paths across week01 and week02 exercises.',
-      'Repaired an unclosed <nav> tag and malformed <img> attribute in basic-layout.html.',
+      'Repaired an unclosed <nav> tag, malformed <img> attribute, and removed stray empty/fragment files.',
       'Upgraded README with live demo links and clear folder navigation.',
+    ],
+    subRepos: [
+      { label: 'WWR Home (Live)', url: 'https://isaacihoon-python.github.io/wdd130/wwr/index.html' },
+      { label: 'About Us (Live)', url: 'https://isaacihoon-python.github.io/wdd130/wwr/about.html' },
+      { label: 'Trips & Packages (Live)', url: 'https://isaacihoon-python.github.io/wdd130/wwr/trips.html' },
+      { label: 'Contact Page (Live)', url: 'https://isaacihoon-python.github.io/wdd130/wwr/contact.html' },
+      { label: 'Week 01–05 Exercises', url: 'https://github.com/IsaacIhoon-python/wdd130' },
     ],
     metrics: [
       { label: 'Site Pages', value: '4 pages' },
