@@ -131,9 +131,9 @@ function renderProjects() {
   setText(countEl, `Showing ${list.length} of ${projects.length} selected projects`);
   container.textContent = '';
 
-  list.forEach((project, idx) => {
+  list.forEach((project) => {
     const card = document.createElement('article');
-    card.className = `project-card${activeCategory === 'All' && idx === 0 ? ' is-featured' : ''}`;
+    card.className = 'project-card';
 
     const mediaBtn = document.createElement('button');
     mediaBtn.type = 'button';
