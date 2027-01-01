@@ -319,7 +319,7 @@ export const projects = [
 
 export const experience = [
   {
-    dates: '2025 — PRESENT',
+    dates: '2023 — PRESENT',
     role: 'Front-End Developer / Technology & Digital Solutions Specialist',
     company: 'Danovate Solutions Limited',
     summary:
@@ -327,7 +327,7 @@ export const experience = [
     highlights: ['35% engagement improvement', '25% faster implementation', '40% lower load time'],
   },
   {
-    dates: 'MAR 2026 — PRESENT',
+    dates: 'MAR 2024 — PRESENT',
     role: 'Executive Virtual Assistant & Automation Specialist',
     company: 'AVGA Digital Hub',
     summary:
@@ -335,7 +335,7 @@ export const experience = [
     highlights: ['~30% admin time reduced via automation', 'HubSpot · Zapier · Notion · Google Workspace'],
   },
   {
-    dates: 'JUN 2025 — PRESENT',
+    dates: 'JUN 2025 — JUN 2026',
     role: 'Administrative Clerk (Digital Systems & Support)',
     company: 'The Church of Jesus Christ of Latter-day Saints',
     summary:
